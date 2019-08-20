@@ -5,7 +5,7 @@ Posteriormente se descubrió que la razón por lo que sucedía esto era debido a
 ## Solución
 Como se mencionó anteriormente el problema era causado debido a darle un argumento a la función que se suponía debía modificar la variable dinámica, así que la manera de solucionarlo fue eliminar dicho argumento e interactuar de manera directa con el cuerpo de la función
 ## Referencia
-*racket, D. (2019). Defining a global variable inside a function in racket. [online] Stack Overflow. Available at: https://stackoverflow.com/questions/33132824/defining-a-global-variable-inside-a-function-in-racket [Accessed 20 Aug. 2019].
+* racket, D. (2019). Defining a global variable inside a function in racket. [online] Stack Overflow. Available at: https://stackoverflow.com/questions/33132824/defining-a-global-variable-inside-a-function-in-racket [Accessed 20 Aug. 2019].
 
 # 2. Problemas con interfaz gráfica
 Durante el desarrollo de la interfaz de interacción con el usuario de encontraron diversos problemas los cuales será generalizados en este apartado por motivos de agilizar su lectura y comprensión.

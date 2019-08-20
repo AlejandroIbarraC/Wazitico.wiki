@@ -1,5 +1,4 @@
 # Plan de actividades 
-***
 <p align="justify"> El proyecto se ha desarrollado bajo el planeamiento mostrado en la siguiente figura:</p>
 
 ***

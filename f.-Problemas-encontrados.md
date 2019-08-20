@@ -5,7 +5,7 @@ Posteriormente se descubrió que la razón por lo que sucedía esto era debido a
 ## Solución
 Como se mencionó anteriormente el problema era causado debido a darle un argumento a la función que se suponía debía modificar la variable dinámica, así que la manera de solucionarlo fue eliminar dicho argumento e interactuar de manera directa con el cuerpo de la función
 ## Referencia
-racket, D. (2019). Defining a global variable inside a function in racket. [online] Stack Overflow. Available at: https://stackoverflow.com/questions/33132824/defining-a-global-variable-inside-a-function-in-racket [Accessed 20 Aug. 2019].
+*racket, D. (2019). Defining a global variable inside a function in racket. [online] Stack Overflow. Available at: https://stackoverflow.com/questions/33132824/defining-a-global-variable-inside-a-function-in-racket [Accessed 20 Aug. 2019].
 
 # 2. Problemas con interfaz gráfica
 Durante el desarrollo de la interfaz de interacción con el usuario de encontraron diversos problemas los cuales será generalizados en este apartado por motivos de agilizar su lectura y comprensión.
@@ -15,8 +15,8 @@ La mayoría de los incordios se suscitaban debido a la poca familiaridad por par
 ## Solución
 El método que se usó para solucionar todos los problemas encontrados con la GUI fue el de investigar e implementar con prueba y error lo aprendido paso a paso hasta finalmente obtener mayor dominio del lenguaje
 ## Referencias
-Docs.racket-lang.org. (2019). The Racket Graphical Interface Toolkit. [online] Available at: https://docs.racket-lang.org/gui/ [Accessed 20 Aug. 2019].
-Groups.google.com. (2019). Google Groups. [online] Available at: https://groups.google.com/forum/#!topic/racket-users/pJzgbKRBN8U [Accessed 20 Aug. 2019].
+* Docs.racket-lang.org. (2019). The Racket Graphical Interface Toolkit. [online] Available at: https://docs.racket-lang.org/gui/ [Accessed 20 Aug. 2019].
+* Groups.google.com. (2019). Google Groups. [online] Available at: https://groups.google.com/forum/#!topic/racket-users/pJzgbKRBN8U [Accessed 20 Aug. 2019].
 
 # 3. Problemas con desarrollo de algoritmos lógicos
 El mayor problema de este apartado fue el intento de implementar el algoritmo de "Dijkstra" como el principal método para el calculo de rutas por medio del peso entre sus nodos; sin embargo se decidió tomó la decisión por parte de todo el grupo desistir de esta idea y darle otro enfoque.
@@ -25,5 +25,5 @@ Después de mucho análisis se llegó a la conclusión de que el algoritmo de "D
 ## Soluciones
 Como principal solución a dicho problema se decidió cambiar el algoritmo principal e implementar DFS y BFS, esto debido a que se consideró optimo y ,a su vez, la diferencia de eficiencia a la hora de modelarlo en el proyecto era prácticamente nula.
 ## Referencias
-CodinGame. (2019). Coding Games and Programming Challenges to Code Better. [online] Available at: https://www.codingame.com/playgrounds/7656/los-caminos-mas-cortos-con-el-algoritmo-de-dijkstra/el-algoritmo-de-dijkstra [Accessed 20 Aug. 2019].
-GeeksforGeeks. (2019). BFS vs DFS for Binary Tree - GeeksforGeeks. [online] Available at: https://www.geeksforgeeks.org/bfs-vs-dfs-binary-tree/ [Accessed 20 Aug. 2019].
+* CodinGame. (2019). Coding Games and Programming Challenges to Code Better. [online] Available at: https://www.codingame.com/playgrounds/7656/los-caminos-mas-cortos-con-el-algoritmo-de-dijkstra/el-algoritmo-de-dijkstra [Accessed 20 Aug. 2019].
+* GeeksforGeeks. (2019). BFS vs DFS for Binary Tree - GeeksforGeeks. [online] Available at: https://www.geeksforgeeks.org/bfs-vs-dfs-binary-tree/ [Accessed 20 Aug. 2019].

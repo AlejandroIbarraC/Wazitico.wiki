@@ -1,0 +1,2 @@
+## Problemas que no pudieron ser solucionados en el proyecto
+Actualmente y hasta el instante de la redacción de este documento no ha existido permanencia de ninguno de los problemas encontrados durante el transcurso del presente proyecto, esto; sin embargo no implica que no se hayan encontrado problemas de manera temporal, dichos problemas serán discutidos en el apartado "Problemas encontrados"

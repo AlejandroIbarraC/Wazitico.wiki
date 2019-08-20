@@ -32,12 +32,13 @@ La gran mayoría fueron problemas con tamaños de ventanas, botones y demás, en
 ***
 
 ### c. Problemas con desarrollo de algoritmos lógicos
-El mayor problema de este apartado fue el intento de implementar el algoritmo de "Dijkstra" como el principal método para el calculo de rutas por medio del peso entre sus nodos; sin embargo se decidió tomó la decisión por parte de todo el grupo desistir de esta idea y darle otro enfoque.
-
-## Motivos
-<p align="justify">Después de mucho análisis se llegó a la conclusión de que el algoritmo de "Dijkstra" tiene un fuerte enfoque a lenguajes orientados a objetos, esto debido que se basa principalmente en el manejo de variables y una abstracción con el fin de modelarlo en un lenguaje con paradigma funcional como "Racket" se consideró poco eficiente.</p>
+<p align="justify">El mayor problema de este apartado fue el intento de implementar el algoritmo de "Dijkstra" como el principal método para el calculo de rutas por medio del peso entre sus nodos; sin embargo se decidió tomó la decisión por parte de todo el grupo desistir de esta idea y darle otro enfoque.</p>
 
 <ul>
+<li> <b>Motivos</b>
+<p align="justify">Después de mucho análisis se llegó a la conclusión de que el algoritmo de "Dijkstra" tiene un fuerte enfoque a lenguajes orientados a objetos, esto debido que se basa principalmente en el manejo de variables y una abstracción con el fin de modelarlo en un lenguaje con paradigma funcional como "Racket" se consideró poco eficiente.</p>
+
+
 <li> <b>Solución</b>
 <p align="justify">Como principal solución a dicho problema se decidió cambiar el algoritmo principal e implementar DFS y BFS, esto debido a que se consideró optimo y ,a su vez, la diferencia de eficiencia a la hora de modelarlo en el proyecto era prácticamente nula.</p></li>
 </ul>

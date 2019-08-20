@@ -20,10 +20,17 @@ El método que se usó para solucionar todos los problemas encontrados con la GU
 
 # 3. Problemas con desarrollo de algoritmos lógicos
 El mayor problema de este apartado fue el intento de implementar el algoritmo de "Dijkstra" como el principal método para el calculo de rutas por medio del peso entre sus nodos; sin embargo se decidió tomó la decisión por parte de todo el grupo desistir de esta idea y darle otro enfoque.
+
 ## Motivos
 Después de mucho análisis se llegó a la conclusión de que el algoritmo de "Dijkstra" tiene un fuerte enfoque a lenguajes orientados a objetos, esto debido que se basa principalmente en el manejo de variables y una abstracción con el fin de modelarlo en un lenguaje con paradigma funcional como "Racket" se consideró poco eficiente.
+
 ## Soluciones
 Como principal solución a dicho problema se decidió cambiar el algoritmo principal e implementar DFS y BFS, esto debido a que se consideró optimo y ,a su vez, la diferencia de eficiencia a la hora de modelarlo en el proyecto era prácticamente nula.
+
 ## Referencias
 * CodinGame. (2019). Coding Games and Programming Challenges to Code Better. [online] Available at: https://www.codingame.com/playgrounds/7656/los-caminos-mas-cortos-con-el-algoritmo-de-dijkstra/el-algoritmo-de-dijkstra [Accessed 20 Aug. 2019].
 * GeeksforGeeks. (2019). BFS vs DFS for Binary Tree - GeeksforGeeks. [online] Available at: https://www.geeksforgeeks.org/bfs-vs-dfs-binary-tree/ [Accessed 20 Aug. 2019].
+
+***
+<p align="center">
+<img src="https://res.cloudinary.com/estalvgs1999/image/upload/v1565472855/CE3104/Captura_de_pantalla_de_2019-08-10_15-28-06_emgk4c.png" height = 100/>

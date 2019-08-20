@@ -1,8 +1,7 @@
 # Algoritmos Desarrollados
 ***
 
-<p aling="justify">Para el proyecto se desarrollaron varios algoritmos los cuales tuvieron como finalidad la funcionalidad del proyecto como un todo, la mayoría de ellos fueron algoritmos de lógica, tanto para la creación como para el manejo del grafo.
-Los algoritmos usados fueron los siguientes:</p>
+<p aling="justify">Para el proyecto se desarrollaron varios algoritmos los cuales tuvieron como finalidad la funcionalidad del proyecto como un todo, la mayoría de ellos fueron algoritmos de lógica, tanto para la creación como para el manejo del grafo.Los algoritmos usados fueron los siguientes:</p>
 
 ### 1. Algoritmo usado para la creación del grafo dinámico
 <p aling="justify">Este algoritmo es una simple adición que muta la variable global o dinámica cada vez que el usuario desee añadir o eliminar un elemento nodo o destino.</p>

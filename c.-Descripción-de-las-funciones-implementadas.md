@@ -12,4 +12,5 @@ La creación del grafo se realizará por medio de la función "crear-Grafo" la c
 ## Conexiones entre puntos
 Las conexiones entre puntos se realizarán por medio de la función "conexiones", dicha función toma como argumentos dos puntos, N1 y N2, el peso entre ellos y un booleano que determina si la conexión será en una o dos direcciones.
 Esta función maneja dos casos y accederá a uno u otro dependiendo del valor de verdad que se le otorgue al booleano "bidireccional"
+Al igual que en las demás funciones, conexiones altera la variable que contiene al grafo e inserta los puntos asociados en una lista de listas, esto con la finalidad de representar sus conexiones a modo de árbol
 ## Calculo de distancias(ESTEBAN)

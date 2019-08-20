@@ -1,4 +1,4 @@
-# Problemas a la hora de modificar la variable dinámica
+# 1. Problemas a la hora de modificar la variable dinámica
 Durante el desarrollo de la parte dinámica del mapa se encontró un inconveniente a la hora de manejar la variable que contendría al grafo, esto sucedió debido a que a la hora de llamarla en cualquiera de las funciones implementadas la variable no presentaba cambios posteriores
 ## Motivos
 Posteriormente se descubrió que la razón por lo que sucedía esto era debido a que la función ya recibía un argumento, el cual se creía que era la lista que se estaba usando, pero esto era solo un argumento que se modificaba de manera local
@@ -7,7 +7,7 @@ Como se mencionó anteriormente el problema era causado debido a darle un argume
 ## Referencia
 racket, D. (2019). Defining a global variable inside a function in racket. [online] Stack Overflow. Available at: https://stackoverflow.com/questions/33132824/defining-a-global-variable-inside-a-function-in-racket [Accessed 20 Aug. 2019].
 
-# Problemas con interfaz gráfica
+# 2. Problemas con interfaz gráfica
 Durante el desarrollo de la interfaz de interacción con el usuario de encontraron diversos problemas los cuales será generalizados en este apartado por motivos de agilizar su lectura y comprensión.
 La gran mayoría fueron problemas con tamaños de ventanas, botones y demás, entre otros inconvenientes menores
 ## Motivos
@@ -18,7 +18,7 @@ El método que se usó para solucionar todos los problemas encontrados con la GU
 Docs.racket-lang.org. (2019). The Racket Graphical Interface Toolkit. [online] Available at: https://docs.racket-lang.org/gui/ [Accessed 20 Aug. 2019].
 Groups.google.com. (2019). Google Groups. [online] Available at: https://groups.google.com/forum/#!topic/racket-users/pJzgbKRBN8U [Accessed 20 Aug. 2019].
 
-# Problemas con desarrollo de algoritmos lógicos
+# 3. Problemas con desarrollo de algoritmos lógicos
 El mayor problema de este apartado fue el intento de implementar el algoritmo de "Dijkstra" como el principal método para el calculo de rutas por medio del peso entre sus nodos; sin embargo se decidió tomó la decisión por parte de todo el grupo desistir de esta idea y darle otro enfoque.
 ## Motivos
 Después de mucho análisis se llegó a la conclusión de que el algoritmo de "Dijkstra" tiene un fuerte enfoque a lenguajes orientados a objetos, esto debido que se basa principalmente en el manejo de variables y una abstracción con el fin de modelarlo en un lenguaje con paradigma funcional como "Racket" se consideró poco eficiente.

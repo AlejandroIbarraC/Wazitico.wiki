@@ -49,10 +49,33 @@ Al igual que en las demás funciones, conexiones altera la variable que contiene
                   (remove-node node (cdr graph))))))
 ```
 ***
-### c. Rutas
+### c. Funciones Básicas de Grafos
+<p align="justify">Las funciones desarrolladas para el manejo de grafos son: </p>
 
+<ul>
 
+<li> <b>solution?</b> <code>(solution? end path)</code> - Indica si una ruta dada es solución de un grafo.</li>
+<li> <b>neighbors?</b> <code>(neighbors? node1 node2 graph)</code> - Indica si dos nodos son vecinos.</li>
+<li> <b>get-neighbors</b> <code>(get-neighbors node1 graph)</code> - Retorna una lista con todos los vecinos de un nodo dado.</li>
+<li> <b>extend</b> <code>(extend path graph)</code> - Extiende un ruta dada a nuevas rutas, estas serán todas las posibilidades del último nodo (Se extiende a sus vecinos).</li>
+<li> <b>weight-btw-nodes</b> <code>(weight-btw-nodes node1 node2 graph)</code> - Retorna el peso que existe entre dos nodos. Si no están conectados retorna 0.</li>
+<li> <b>path-weight</b> <code>(path-weight path graph)</code>- Recorre la ruta tomando pares de nodos (siempre los dos primeros de lista) averiguando el peso que hay entre ellos y lo suma a lo que retorna la llamada recursiva sin el primer nodo de la ruta, de modo que al final la suma de cada par de como resultado el peso total de la ruta.</li>
+<li> <b>node?</b>  <code>(node? node graph)</code> - Retorna la <i>lista de vecinos</i> de un nodo dado.</li>
+</ul>
 
+***
+
+### d. Rutas
+<p align="justify">Las funciones desarrolladas para la búsqueda de rutas en un grafo son: </p>
+
+<ul>
+<li> <b>get-path</b> <code>(get-path start end graph)</code> - Esta función encapsula la función de búsqueda por DFS. Retorna la lista de rutas ordenada de menor a mayor según su peso.</li>
+
+<li><b>DFS-ALL</b> <code>(DFS-ALL start end graph)</code> - Esta función se encarga de encontrar todas las rutas entre dos nodos dados, mediante el algoritmo de búsqueda por profundidad (Detallado en la sección de algoritmos desarrollados). Retorna una lista con todas las rutas posibles.</li>
+</ul>
+
+<li><b>BFS-ALL</b> <code>(BFS-ALL start end graph)</code> - Esta función se encarga de encontrar todas las rutas entre dos nodos dados, mediante el algoritmo de búsqueda por anchura (Detallado en la sección de algoritmos desarrollados). Retorna una lista con todas las rutas posibles.</li>
+</ul>
 
 ***
 <p align="center">

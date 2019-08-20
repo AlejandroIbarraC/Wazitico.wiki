@@ -1,7 +1,7 @@
 # Algoritmos Desarrollados
 ***
 
-<p aling="justify">Para el proyecto se desarrollaron varios algoritmos los cuales tuvieron como finalidad la funcionalidad del proyecto como un todo, la mayoría de ellos fueron algoritmos de lógica, tanto para la creación como para el manejo del grafo.<br>
+<p aling="justify">Para el proyecto se desarrollaron varios algoritmos los cuales tuvieron como finalidad la funcionalidad del proyecto como un todo, la mayoría de ellos fueron algoritmos de lógica, tanto para la creación como para el manejo del grafo.
 Los algoritmos usados fueron los siguientes:</p>
 
 ### 1. Algoritmo usado para la creación del grafo dinámico

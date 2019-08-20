@@ -1,4 +1,4 @@
-<p align="center"><img src="https://res.cloudinary.com/estalvgs1999/image/upload/v1566335637/CE3104/Captura_de_pantalla_de_2019-08-20_15-12-11_ktj3kj.png" height = 150/>
+<p align="center"><img src="https://res.cloudinary.com/estalvgs1999/image/upload/v1566336044/CE3104/Captura_de_pantalla_de_2019-08-20_15-20-25_nnbehs.png" height = 200/>
 </p>
 
 ***

@@ -5,3 +5,7 @@ A lo largo de todo el proyecto se obtuvieron múltiples conocimientos los cuales
 3. Como grupo se pudo concluir y contrastar la diferencia entre paradigmas, remarcando esto la importancia de mantener buenas practicas e implementar de manera correcta las directrices de cada paradigma a la hora de programar
 4. La importancia de crear un ambiente de interacción usuario-código amigable e intuitivo y junto con esto poner en perspectiva práctica la importancia de desarrollar dicho ambiente con cambios dinámicos en tiempo real por parte del usuario
 5.
+
+***
+<p align="center">
+<img src="https://res.cloudinary.com/estalvgs1999/image/upload/v1565472855/CE3104/Captura_de_pantalla_de_2019-08-10_15-28-06_emgk4c.png" height = 100/>

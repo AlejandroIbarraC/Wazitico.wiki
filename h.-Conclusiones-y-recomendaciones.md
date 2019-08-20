@@ -1,5 +1,4 @@
 # Conclusiones
-***
 <p align="justify">A lo largo de todo el proyecto se obtuvieron múltiples conocimientos los cuales serán, sin duda alguna, provechosos en futuros proyectos, en este apartado se pretende resumirlos de manera concisa y directa.</p>
 
 1. La importancia de estructurar cúmulos de datos complejos como listas para facilitar su manejo lógico a la hora de usar un paradigma de tipo funcional, en este caso en Racket.

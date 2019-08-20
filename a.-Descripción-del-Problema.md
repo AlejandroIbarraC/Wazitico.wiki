@@ -1,0 +1,3 @@
+Se deberá implementar una aplicación cuyo fin será poder obtener direcciones y rutas desde diversos puntos, dichos puntos estarán desplegados en una mapa para facilidad visual del usuario.
+La aplicación deberá ser desarrollada usando el lenguaje de paradigma funcional "Racket" el cual se trabajará en el ambiente de programación "DrRacket".
+El mapa se modelará por medio de grafos, los cuales a su vez se modelarán dentro del lenguaje por medio de listas, las cuales contendrán los diferentes puntos que actuarán como "Destinos" y "Partidas"

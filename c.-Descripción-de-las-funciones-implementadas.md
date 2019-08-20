@@ -72,7 +72,6 @@ Al igual que en las demás funciones, conexiones altera la variable que contiene
 <li> <b>get-path</b> <code>(get-path start end graph)</code> - Esta función encapsula la función de búsqueda por DFS. Retorna la lista de rutas ordenada de menor a mayor según su peso.</li>
 
 <li><b>DFS-ALL</b> <code>(DFS-ALL start end graph)</code> - Esta función se encarga de encontrar todas las rutas entre dos nodos dados, mediante el algoritmo de búsqueda por profundidad (Detallado en la sección de algoritmos desarrollados). Retorna una lista con todas las rutas posibles.</li>
-</ul>
 
 <li><b>BFS-ALL</b> <code>(BFS-ALL start end graph)</code> - Esta función se encarga de encontrar todas las rutas entre dos nodos dados, mediante el algoritmo de búsqueda por anchura (Detallado en la sección de algoritmos desarrollados). Retorna una lista con todas las rutas posibles.</li>
 </ul>

@@ -15,6 +15,15 @@ El mapa se modelará por medio de grafos, los cuales a su vez se modelarán dent
 * **Mapa de la ciudad:** <p align="justify"> <i>Arcadia Bay</i> es la ciudad que <b>Wazitico</b> trae cargada para navegar. La aplicación brinda un mapa con todas las localidades importantes, carreteras y permite encontrar rutas entre ellos.</p>
 
 * **Búsqueda de Rutas:** <p align="justify"> <b>Wazitico</b> tiene como principal función brindar al usuario la mejor ruta hacia su destino; dándole al usuario como <i>primer opción la ruta más corta</i>, sin embargo el sistema le proporciona todas las rutas hacia su destino, de modo que el usuario pueda elegir la que le sea conveniente.</p>
+
+### Objetivo General
+Desarrollar una aplicación que permita reafirmar el conocimiento del paradigma de programación funcional.
+
+### Objetivos Específicos
+* Crear una aplicación que resuelva el problema utilizando DrRacket.
+* Aplicar los conceptos de programación funcional.
+* Crear y manipular listas como estructuras de datos.
+
 ***
 <p align="center">
 <img src="https://res.cloudinary.com/estalvgs1999/image/upload/v1566335637/CE3104/Captura_de_pantalla_de_2019-08-20_15-12-11_ktj3kj.png" height = 100/>

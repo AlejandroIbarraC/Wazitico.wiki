@@ -1,3 +1,5 @@
+<p align="center"><img src="https://res.cloudinary.com/estalvgs1999/image/upload/v1565472855/CE3104/Captura_de_pantalla_de_2019-08-10_15-28-06_emgk4c.png" height = 150/>
+</p>
 
 ***
 # Wazescheme
@@ -14,3 +16,5 @@ El mapa se modelará por medio de grafos, los cuales a su vez se modelarán dent
 
 * **Búsqueda de Rutas:** <p align="justify"> <b>Wazecheme</b> tiene como principal función brindar al usuario la mejor ruta hacia su destino; dándole al usuario como <i>primer opción la ruta más corta</i>, sin embargo el sistema le proporciona todas las rutas hacia su destino, de modo que el usuario pueda elegir la que le sea conveniente.</p>
 ***
+<p align="center">
+<img src="https://res.cloudinary.com/estalvgs1999/image/upload/v1565472855/CE3104/Captura_de_pantalla_de_2019-08-10_15-28-06_emgk4c.png" height = 100/>

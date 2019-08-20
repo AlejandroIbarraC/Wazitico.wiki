@@ -1,10 +1,10 @@
 ## Proyecto I - Wazitico
 
-###Profesor: 
+### Profesor: 
 
 Marco Rivera
 
-###Estudiantes:
+### Estudiantes:
 
 Jesús Sandoval Morales - 2018203706
 
@@ -12,11 +12,11 @@ Alejandro Ibarra Campos - 2018089951
 
 Esteban Vargas - 
 
-###Curso:
+### Curso:
 Lenguajes
 
-###Lenguaje utilizado:
+### Lenguaje utilizado:
 Racket
 
-###Fecha:
+### Fecha:
 II semestre 2019

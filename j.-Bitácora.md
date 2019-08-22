@@ -1,3 +1,5 @@
+# Bitacora
+
 ## 9 De agosto de 2019.
 El día de hoy desde plena mañana planeamos una reunión para empezar la planificación del proyecto en cuestión. La reunión estaba programada para las 5 p.m del día presente; sin embargo, por motivos de lluvia y choque de horarios en cursos y actividades lectivas decidimos reunirnos de manera no presencial por medio de una llamada en la plataforma "Discord" a las 8:12 p.m.
 Durante la reunión se hizo la división principal de tareas por medio de un Excel en línea, en dicha hoja de cálculo se acordaron las tareas a realizar por cada miembro así como las horas que se deberán, teóricamente, invertir en cada una.

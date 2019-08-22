@@ -1,6 +1,6 @@
 <img src="https://res.cloudinary.com/estalvgs1999/image/upload/v1566336044/CE3104/Captura_de_pantalla_de_2019-08-20_15-20-25_nnbehs.png" height = 200/>
 ***
-### Equipo:
+### Equipo
 
 * **Jesús Sandoval Morales** [2018203706] - _Desarrollador_ - [shuzz22260427](https://github.com/shuzz22260427)
 

@@ -1,11 +1,9 @@
-<p align="center"><img src="https://res.cloudinary.com/estalvgs1999/image/upload/v1566336044/CE3104/Captura_de_pantalla_de_2019-08-20_15-20-25_nnbehs.png" height = 200/>
-</p>
+src="https://res.cloudinary.com/estalvgs1999/image/upload/v1566336044/CE3104/Captura_de_pantalla_de_2019-08-20_15-20-25_nnbehs.png" height = 200/>
 
 ***
 # Wazitico
 
-<p align="justify">
-<b>Wazitico</b> corresponde a la primer tarea del curso de Lenguajes, Compiladores e Intérpretes [CE 3104] en el cual se deberá implementar una aplicación basada en la popular aplicación móvil <b> waze </b> cuyo fin será poder obtener direcciones y rutas desde diversos puntos en un mapa, dichos puntos serán desplegados en una interfaz gráfica amigable para facilidad visual del usuario.
+Wazitico corresponde a la primer tarea del curso de Lenguajes, Compiladores e Intérpretes [CE 3104] en el cual se deberá implementar una aplicación basada en la popular aplicación móvil <b> waze </b> cuyo fin será poder obtener direcciones y rutas desde diversos puntos en un mapa, dichos puntos serán desplegados en una interfaz gráfica amigable para facilidad visual del usuario.
 <br>
 La aplicación se ha desarrollado en el lenguaje de <b>paradigma funcional</b> <i>"Racket"</i> el cual se trabajará en el ambiente de programación <i>DrRacket</i>.<br>
 El mapa se modelará por medio de grafos, los cuales a su vez se modelarán dentro del lenguaje por medio de listas, las cuales contendrán los diferentes puntos que actuarán como "Destinos" y "Partidas". <b>Waztico</b> provee las siguientes funcionalidades:</p>

@@ -11,9 +11,6 @@ En principio cada miembro del grupo empezó con su tarea inicial asignada
 **Alejandro**:Inicia investigación sobre el manejo de la GUI en Racket y su interfaz en general
 **Esteban**:Apoya a Alejandro con la GUI, además empieza a crear grafos de prueba para futuras pruebas
 
-## 11 y 12 de agosto del 2019
-No hubieron aportes relevantes para el proyecto debido a 
-
 ## 13 de agosto del 2019
 El día de hoy se realizó el primer commit por parte de Esteban, el cuál contenía el primer prototipo de gráfico estático y el cuál se utilizará para pruebas posteriores y la prueba de todos los métodos en general.
 El hecho más importante ocurrido hoy fue el descubrimiento, debido a una consulta con el profesor Marcos Rivera, acerca de que se debía implementar una versión dinámica del grafo, el cuál deberá ser capaz de actualizarse en tiempo real.

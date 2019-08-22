@@ -7,6 +7,7 @@ Se termina la llamada a las 10:54 p.m del presente día
 ## 10 de agosto del 2019
 El día de hoy se crea el grupo de WhatsApp "Por la teja en lenguajes" el cual tendrá como fin la comunicación por parte de todos los miembros de manera ágil y rápida.
 En principio cada miembro del grupo empezó con su tarea inicial asignada
+
 **Jesús**: Inicia investigación sobre variables mutables y su modificación, investiga sobre algoritmos de búsqueda de rutas y las funciones que serán necesarias
 
 **Alejandro**:Inicia investigación sobre el manejo de la GUI en Racket y su interfaz en general

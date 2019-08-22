@@ -1,7 +1,4 @@
-<p align="center">
 <img src="https://res.cloudinary.com/estalvgs1999/image/upload/v1566336044/CE3104/Captura_de_pantalla_de_2019-08-20_15-20-25_nnbehs.png" height = 200/>
-</p>
-
 ***
 ### Equipo:
 
@@ -22,6 +19,3 @@ Lenguajes, Compiladores e Intérpretes - CE 3104
 
 
 ***
-<p align="center">
-<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
-</p>
